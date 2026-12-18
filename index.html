@@ -35,14 +35,14 @@
 </head>
 <body class="min-h-screen flex flex-col">
 
-    <!-- GLOBAL NOTIFICATION TOAST / MODAL -->
-    <div id="custom-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/60 backdrop-blur-xs p-4">
-        <div class="bg-white rounded-2xl shadow-2xl max-w-md w-full overflow-hidden border border-slate-200 animate-fade-in">
+    <!-- GLOBAL NOTIFICATION MODAL -->
+    <div id="custom-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/60 p-4">
+        <div class="bg-white rounded-2xl shadow-2xl max-w-md w-full overflow-hidden border border-slate-200">
             <div id="modal-header" class="px-5 py-4 bg-blue-700 text-white flex items-center justify-between">
                 <h3 id="modal-title" class="font-bold text-base flex items-center gap-2">
                     <i class="fa-solid fa-circle-info"></i> Informasi Sistem
                 </h3>
-                <button onclick="closeCustomModal()" class="text-white/80 hover:text-white text-lg">
+                <button type="button" onclick="closeCustomModal()" class="text-white/80 hover:text-white text-lg">
                     <i class="fa-solid fa-xmark"></i>
                 </button>
             </div>
@@ -60,7 +60,7 @@
         <header class="anbk-header-bg text-white shadow-md">
             <div class="max-w-6xl mx-auto px-4 py-4 flex flex-wrap items-center justify-between gap-4">
                 <div class="flex items-center gap-3.5">
-                    <div class="w-12 h-12 rounded-xl bg-white/15 border border-white/25 flex items-center justify-center shadow-inner">
+                    <div class="w-12 h-12 rounded-xl bg-white/15 border border-white/25 flex items-center justify-center">
                         <svg class="w-8 h-8 text-amber-300" viewBox="0 0 24 24" fill="currentColor">
                             <path d="M12 2L2 7l10 5 10-5-10-5zm0 7.5L5.2 6.1 12 2.8l6.8 3.3L12 9.5zm-8 4.2v4.8c0 1.4 3.6 3.5 8 3.5s8-2.1 8-3.5v-4.8l-8 4-8-4z"/>
                         </svg>
@@ -79,7 +79,6 @@
 
         <main class="flex-1 flex items-center justify-center p-4 sm:p-6">
             <div class="max-w-4xl w-full grid grid-cols-1 lg:grid-cols-5 bg-white rounded-3xl shadow-xl border border-slate-200 overflow-hidden">
-                <!-- Panel Kiri Info -->
                 <div class="lg:col-span-2 bg-gradient-to-br from-slate-900 via-blue-950 to-blue-900 text-white p-6 sm:p-8 flex flex-col justify-between">
                     <div>
                         <span class="inline-block px-3 py-1 rounded-full bg-sky-500/20 border border-sky-400/30 text-sky-300 text-xs font-bold mb-4">
@@ -87,14 +86,14 @@
                         </span>
                         <h2 class="text-2xl font-extrabold leading-snug mb-3">Tes Kemampuan Akademik (TKA) Jenjang SD/MI</h2>
                         <p class="text-slate-300 text-xs sm:text-sm leading-relaxed mb-6">
-                            Sistem asesmen berbasis komputer untuk mengukur capaian kompetensi Numerasi (Matematika) dan Literasi Membaca peserta didik kelas V & VI.
+                            Sistem asesmen berbasis komputer untuk mengukur capaian kompetensi Numerasi (Matematika) dan Literasi Membaca peserta didik kelas V &amp; VI.
                         </p>
                         <div class="space-y-3 text-xs">
                             <div class="flex items-center gap-3 bg-white/10 p-3 rounded-xl">
                                 <i class="fa-solid fa-list-check text-amber-300 text-base"></i>
                                 <div>
                                     <div class="font-bold">30 Butir Soal Per Mapel</div>
-                                    <div class="text-slate-300">PG, PG Kompleks & Benar/Salah</div>
+                                    <div class="text-slate-300">PG, PG Kompleks &amp; Benar/Salah</div>
                                 </div>
                             </div>
                             <div class="flex items-center gap-3 bg-white/10 p-3 rounded-xl">
@@ -118,14 +117,13 @@
                     </div>
                 </div>
 
-                <!-- Panel Kanan Form Login -->
                 <div class="lg:col-span-3 p-6 sm:p-8">
-                    <div class="flex items-center justify-between mb-5">
+                    <div class="flex flex-wrap items-center justify-between gap-2 mb-5">
                         <div>
                             <h3 class="text-xl font-extrabold text-slate-800">Login Peserta Ujian</h3>
                             <p class="text-xs text-slate-500">Silakan lengkapi identitas dan pilih mata pelajaran</p>
                         </div>
-                        <button type="button" onclick="fillDemoData()" class="px-3 py-2 rounded-xl bg-amber-50 hover:bg-amber-100 text-amber-800 border border-amber-300 text-xs font-bold transition flex items-center gap-1.5 shadow-2xs">
+                        <button type="button" onclick="fillDemoData()" class="px-3 py-2 rounded-xl bg-amber-50 hover:bg-amber-100 text-amber-800 border border-amber-300 text-xs font-bold transition flex items-center gap-1.5">
                             <i class="fa-solid fa-wand-magic-sparkles"></i> Isi Data Demo Otomatis
                         </button>
                     </div>
@@ -170,7 +168,7 @@
                             <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
                                 <label class="cursor-pointer">
                                     <input type="radio" name="mapel" value="matematika" checked class="peer sr-only">
-                                    <div class="p-3.5 rounded-2xl border-2 border-slate-200 bg-slate-50 peer-checked:border-blue-600 peer-checked:bg-blue-50/80 transition text-center shadow-2xs">
+                                    <div class="p-3.5 rounded-2xl border-2 border-slate-200 bg-slate-50 peer-checked:border-blue-600 peer-checked:bg-blue-50/80 transition text-center">
                                         <div class="w-10 h-10 mx-auto mb-2 rounded-xl bg-blue-100 text-blue-700 flex items-center justify-center text-lg">
                                             <i class="fa-solid fa-calculator"></i>
                                         </div>
@@ -180,7 +178,7 @@
                                 </label>
                                 <label class="cursor-pointer">
                                     <input type="radio" name="mapel" value="literasi" class="peer sr-only">
-                                    <div class="p-3.5 rounded-2xl border-2 border-slate-200 bg-slate-50 peer-checked:border-emerald-600 peer-checked:bg-emerald-50/80 transition text-center shadow-2xs">
+                                    <div class="p-3.5 rounded-2xl border-2 border-slate-200 bg-slate-50 peer-checked:border-emerald-600 peer-checked:bg-emerald-50/80 transition text-center">
                                         <div class="w-10 h-10 mx-auto mb-2 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center text-lg">
                                             <i class="fa-solid fa-book-open-reader"></i>
                                         </div>
@@ -213,10 +211,10 @@
                     </div>
                     <div>
                         <h1 class="text-base sm:text-lg font-extrabold">PUSMENDIK - TKA SD / MI 2026</h1>
-                        <p class="text-[11px] text-sky-200">Tahap Konfirmasi Data Peserta & Pakta Integritas</p>
+                        <p class="text-[11px] text-sky-200">Tahap Konfirmasi Data Peserta &amp; Pakta Integritas</p>
                     </div>
                 </div>
-                <button onclick="backToLogin()" class="px-3.5 py-2 rounded-xl bg-white/15 hover:bg-white/25 text-xs font-bold transition">
+                <button type="button" onclick="backToLogin()" class="px-3.5 py-2 rounded-xl bg-white/15 hover:bg-white/25 text-xs font-bold transition">
                     <i class="fa-solid fa-arrow-left mr-1"></i> Ganti Peserta
                 </button>
             </div>
@@ -234,9 +232,8 @@
                 </div>
 
                 <div class="p-6 sm:p-8 grid grid-cols-1 md:grid-cols-2 gap-6">
-                    <!-- Tabel Biodata -->
                     <div class="bg-slate-50 rounded-2xl p-5 border border-slate-200 space-y-3 text-sm">
-                        <h3 class="font-extrabold text-slate-800 border-b border-slate-200 pb-2 mb-3">Identitas & Paket Tes</h3>
+                        <h3 class="font-extrabold text-slate-800 border-b border-slate-200 pb-2 mb-3">Identitas &amp; Paket Tes</h3>
                         <div class="grid grid-cols-3">
                             <span class="text-slate-500 font-medium">NISN</span>
                             <span id="conf-nisn" class="col-span-2 font-mono font-bold text-slate-800">-</span>
@@ -263,7 +260,6 @@
                         </div>
                     </div>
 
-                    <!-- Tata Tertib -->
                     <div class="flex flex-col justify-between">
                         <div class="bg-amber-50/80 border border-amber-200 rounded-2xl p-5">
                             <h3 class="font-extrabold text-amber-900 text-sm mb-2.5 flex items-center gap-2">
@@ -278,7 +274,7 @@
                         </div>
 
                         <div class="mt-5">
-                            <button onclick="startExam()" class="w-full py-3.5 px-6 rounded-2xl bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold text-sm shadow-lg shadow-emerald-600/25 transition flex items-center justify-center gap-2">
+                            <button type="button" onclick="startExam()" class="w-full py-3.5 px-6 rounded-2xl bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold text-sm shadow-lg shadow-emerald-600/25 transition flex items-center justify-center gap-2">
                                 <i class="fa-solid fa-play"></i>
                                 <span>MULAI UJIAN SEKARANG</span>
                             </button>
@@ -293,7 +289,6 @@
     <!-- HALAMAN 3: RUANG UJIAN CBT REALISTIS                                  -->
     <!-- ===================================================================== -->
     <section id="page-exam" class="hidden flex-1 flex-col h-screen overflow-hidden">
-        <!-- Top Header CBT -->
         <header class="anbk-header-bg text-white shadow-md shrink-0">
             <div class="px-3 sm:px-6 py-2.5 flex flex-wrap items-center justify-between gap-2">
                 <div class="flex items-center gap-3">
@@ -311,7 +306,6 @@
                     </div>
                 </div>
 
-                <!-- Kontrol Timer & Daftar Soal -->
                 <div class="flex items-center gap-2 sm:gap-3">
                     <div id="timer-box" class="bg-slate-950/75 border border-slate-600 px-3 py-1.5 rounded-xl flex items-center gap-2">
                         <span class="text-[11px] text-slate-300 hidden md:inline">Sisa Waktu:</span>
@@ -319,17 +313,16 @@
                         <span id="timer-display" class="font-mono font-extrabold text-sm sm:text-base tracking-wider text-white">75:00</span>
                     </div>
 
-                    <button onclick="openQuestionListModal()" class="px-3 sm:px-4 py-2 rounded-xl bg-sky-500 hover:bg-sky-400 text-slate-950 font-extrabold text-xs sm:text-sm shadow transition flex items-center gap-1.5">
+                    <button type="button" onclick="openQuestionListModal()" class="px-3 sm:px-4 py-2 rounded-xl bg-sky-500 hover:bg-sky-400 text-slate-950 font-extrabold text-xs sm:text-sm shadow transition flex items-center gap-1.5">
                         <i class="fa-solid fa-table-cells"></i>
                         <span>Daftar Soal</span>
                     </button>
                 </div>
             </div>
 
-            <!-- Sub-Header Nomor Soal & Pengatur Ukuran Font -->
             <div class="bg-slate-900/45 border-t border-white/10 px-3 sm:px-6 py-2 flex flex-wrap items-center justify-between gap-2 text-xs">
                 <div class="flex items-center gap-2.5">
-                    <span class="bg-white text-blue-900 font-extrabold px-3 py-1 rounded-lg shadow-2xs">
+                    <span class="bg-white text-blue-900 font-extrabold px-3 py-1 rounded-lg">
                         Soal No. <span id="q-number-display">1</span> dari 30
                     </span>
                     <span id="q-type-badge" class="px-2.5 py-1 rounded-lg bg-blue-500/30 border border-blue-300/30 text-sky-100 font-semibold">
@@ -339,17 +332,15 @@
 
                 <div class="flex items-center gap-1.5">
                     <span class="text-slate-200 mr-1 hidden sm:inline">Ukuran Huruf:</span>
-                    <button onclick="setFontSize('sm')" id="btn-font-sm" class="w-7 h-7 rounded-lg bg-white/15 hover:bg-white/25 font-bold text-xs transition">A-</button>
-                    <button onclick="setFontSize('md')" id="btn-font-md" class="w-7 h-7 rounded-lg bg-amber-400 text-slate-950 font-extrabold text-xs transition">A</button>
-                    <button onclick="setFontSize('lg')" id="btn-font-lg" class="w-7 h-7 rounded-lg bg-white/15 hover:bg-white/25 font-bold text-xs transition">A+</button>
+                    <button type="button" onclick="setFontSize('sm')" id="btn-font-sm" class="w-7 h-7 rounded-lg bg-white/15 hover:bg-white/25 font-bold text-xs transition">A-</button>
+                    <button type="button" onclick="setFontSize('md')" id="btn-font-md" class="w-7 h-7 rounded-lg bg-amber-400 text-slate-950 font-extrabold text-xs transition">A</button>
+                    <button type="button" onclick="setFontSize('lg')" id="btn-font-lg" class="w-7 h-7 rounded-lg bg-white/15 hover:bg-white/25 font-bold text-xs transition">A+</button>
                 </div>
             </div>
         </header>
 
-        <!-- Area Konten Soal (Split-Screen 2 Kolom / 1 Kolom Otomatis) -->
         <main id="exam-workspace" class="flex-1 overflow-y-auto p-3 sm:p-5 custom-scroll">
             <div id="question-grid-container" class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-5 items-start">
-                <!-- Kolom Kiri: Stimulus Bacaan / Diagram / Tabel -->
                 <div id="stimulus-panel" class="lg:col-span-6 bg-white rounded-2xl shadow-sm border border-slate-200 p-4 sm:p-6 custom-scroll lg:max-h-[calc(100vh-195px)] lg:overflow-y-auto">
                     <div class="flex items-center gap-2 text-xs font-extrabold uppercase tracking-wider text-blue-700 mb-3 pb-2 border-b border-slate-100">
                         <i class="fa-solid fa-book-open"></i> Stimulus / Bahan Bacaan
@@ -357,7 +348,6 @@
                     <div id="stimulus-content" class="font-scale-md text-slate-700 space-y-3"></div>
                 </div>
 
-                <!-- Kolom Kanan: Pertanyaan & Opsi Jawaban -->
                 <div id="question-panel" class="lg:col-span-6 bg-white rounded-2xl shadow-sm border border-slate-200 p-4 sm:p-6 custom-scroll lg:max-h-[calc(100vh-195px)] lg:overflow-y-auto">
                     <div id="question-prompt" class="font-scale-md font-semibold text-slate-800 mb-5 leading-relaxed"></div>
                     <div id="answer-options-container" class="space-y-3"></div>
@@ -365,10 +355,9 @@
             </div>
         </main>
 
-        <!-- Footer Navigasi Bawah CBT -->
         <footer class="bg-white border-t border-slate-200 px-3 sm:px-6 py-3 shrink-0 shadow-[0_-4px_12px_rgba(0,0,0,0.04)]">
             <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2.5">
-                <button id="btn-prev" onclick="prevQuestion()" class="px-4 sm:px-5 py-2.5 rounded-xl bg-rose-600 hover:bg-rose-700 disabled:opacity-40 disabled:cursor-not-allowed text-white font-bold text-xs sm:text-sm shadow transition flex items-center gap-2">
+                <button type="button" id="btn-prev" onclick="prevQuestion()" class="px-4 sm:px-5 py-2.5 rounded-xl bg-rose-600 hover:bg-rose-700 disabled:opacity-40 disabled:cursor-not-allowed text-white font-bold text-xs sm:text-sm shadow transition flex items-center gap-2">
                     <i class="fa-solid fa-chevron-left"></i>
                     <span>Soal Sebelumnya</span>
                 </button>
@@ -378,7 +367,7 @@
                     <span>Ragu-Ragu</span>
                 </label>
 
-                <button id="btn-next" onclick="nextQuestion()" class="px-4 sm:px-5 py-2.5 rounded-xl bg-blue-700 hover:bg-blue-800 text-white font-bold text-xs sm:text-sm shadow transition flex items-center gap-2">
+                <button type="button" id="btn-next" onclick="nextQuestion()" class="px-4 sm:px-5 py-2.5 rounded-xl bg-blue-700 hover:bg-blue-800 text-white font-bold text-xs sm:text-sm shadow transition flex items-center gap-2">
                     <span id="btn-next-text">Soal Berikutnya</span>
                     <i id="btn-next-icon" class="fa-solid fa-chevron-right"></i>
                 </button>
@@ -387,18 +376,17 @@
     </section>
 
     <!-- MODAL DAFTAR NOMOR SOAL (GRID 5 KOLOM) -->
-    <div id="question-list-modal" class="fixed inset-0 z-40 hidden items-center justify-center bg-slate-900/65 backdrop-blur-xs p-4">
+    <div id="question-list-modal" class="fixed inset-0 z-40 hidden items-center justify-center bg-slate-900/65 p-4">
         <div class="bg-white rounded-3xl shadow-2xl max-w-md w-full overflow-hidden border border-slate-200">
             <div class="anbk-header-bg text-white px-5 py-4 flex items-center justify-between">
                 <h3 class="font-extrabold text-base flex items-center gap-2">
                     <i class="fa-solid fa-grip"></i> Daftar Nomor Soal (1 - 30)
                 </h3>
-                <button onclick="closeQuestionListModal()" class="w-8 h-8 rounded-lg bg-white/15 hover:bg-white/25 flex items-center justify-center">
+                <button type="button" onclick="closeQuestionListModal()" class="w-8 h-8 rounded-lg bg-white/15 hover:bg-white/25 flex items-center justify-center">
                     <i class="fa-solid fa-xmark"></i>
                 </button>
             </div>
             <div class="p-5">
-                <!-- Legenda Status -->
                 <div class="grid grid-cols-3 gap-2 text-[11px] font-semibold mb-4 bg-slate-50 p-2.5 rounded-xl border border-slate-200">
                     <div class="flex items-center gap-1.5">
                         <span class="w-4 h-4 rounded bg-blue-600 inline-block"></span> Dijawab
@@ -411,15 +399,14 @@
                     </div>
                 </div>
 
-                <!-- Grid 5 Kolom Nomor 1-30 -->
                 <div id="question-grid-numbers" class="grid grid-cols-5 gap-2.5 max-h-72 overflow-y-auto p-1 custom-scroll"></div>
 
                 <div class="mt-5 pt-4 border-t border-slate-200 flex justify-between items-center gap-3">
-                    <button onclick="closeQuestionListModal()" class="px-4 py-2.5 rounded-xl bg-slate-200 hover:bg-slate-300 text-slate-800 font-bold text-xs">
+                    <button type="button" onclick="closeQuestionListModal()" class="px-4 py-2.5 rounded-xl bg-slate-200 hover:bg-slate-300 text-slate-800 font-bold text-xs">
                         Tutup
                     </button>
-                    <button onclick="confirmFinishExam()" class="px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold text-xs shadow">
-                        <i class="fa-solid fa-flag-checkered mr-1"></i> Selesai & Kumpulkan
+                    <button type="button" onclick="confirmFinishExam()" class="px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold text-xs shadow">
+                        <i class="fa-solid fa-flag-checkered mr-1"></i> Selesai &amp; Kumpulkan
                     </button>
                 </div>
             </div>
@@ -438,14 +425,14 @@
                     </div>
                     <div>
                         <h1 class="text-lg font-extrabold">Laporan Hasil Ujian TKA SD 2026</h1>
-                        <p class="text-xs text-sky-200">Rekapitulasi Skor & Pembahasan Kunci Jawaban</p>
+                        <p class="text-xs text-sky-200">Rekapitulasi Skor &amp; Pembahasan Kunci Jawaban</p>
                     </div>
                 </div>
                 <div class="flex items-center gap-2">
-                    <button onclick="window.print()" class="px-4 py-2 rounded-xl bg-white/15 hover:bg-white/25 text-white font-bold text-xs transition flex items-center gap-1.5">
+                    <button type="button" onclick="window.print()" class="px-4 py-2 rounded-xl bg-white/15 hover:bg-white/25 text-white font-bold text-xs transition flex items-center gap-1.5">
                         <i class="fa-solid fa-print"></i> Cetak Hasil
                     </button>
-                    <button onclick="resetToHome()" class="px-4 py-2 rounded-xl bg-amber-400 hover:bg-amber-500 text-slate-950 font-extrabold text-xs transition flex items-center gap-1.5">
+                    <button type="button" onclick="resetToHome()" class="px-4 py-2 rounded-xl bg-amber-400 hover:bg-amber-500 text-slate-950 font-extrabold text-xs transition flex items-center gap-1.5">
                         <i class="fa-solid fa-rotate-right"></i> Ulangi / Ganti Mapel
                     </button>
                 </div>
@@ -453,7 +440,6 @@
         </header>
 
         <main class="flex-1 max-w-5xl w-full mx-auto p-4 sm:p-6 space-y-6">
-            <!-- Kartu Ringkasan Skor -->
             <div class="bg-white rounded-3xl shadow-lg border border-slate-200 overflow-hidden print-full">
                 <div class="bg-slate-900 text-white px-6 py-4 flex flex-wrap items-center justify-between gap-2">
                     <div>
@@ -466,8 +452,15 @@
                     </div>
                 </div>
 
+                <!-- Indikator Status Pengiriman ke Google Sheets -->
+                <div class="px-6 pt-5 no-print">
+                    <div id="gsheet-status" class="px-4 py-3 rounded-2xl border border-slate-200 bg-slate-50 text-slate-700 text-xs sm:text-sm font-semibold flex items-center gap-2.5">
+                        <i class="fa-solid fa-cloud-arrow-up text-slate-500"></i>
+                        <span>Menyiapkan pengiriman rekap nilai ke Google Sheets...</span>
+                    </div>
+                </div>
+
                 <div class="p-6 sm:p-8 grid grid-cols-1 md:grid-cols-12 gap-6 items-center">
-                    <!-- Nilai Akhir -->
                     <div class="md:col-span-4 text-center p-6 rounded-2xl bg-gradient-to-br from-blue-50 to-indigo-50 border border-blue-200">
                         <div class="text-xs font-extrabold uppercase tracking-wider text-blue-700 mb-1">Nilai Akhir TKA</div>
                         <div id="res-score" class="text-5xl font-black text-blue-800 my-2">0</div>
@@ -476,7 +469,6 @@
                         </span>
                     </div>
 
-                    <!-- Rincian Benar, Salah, Kosong & Waktu -->
                     <div class="md:col-span-8 grid grid-cols-2 sm:grid-cols-4 gap-3">
                         <div class="p-4 rounded-2xl bg-emerald-50 border border-emerald-200 text-center">
                             <div class="text-emerald-600 text-lg mb-1"><i class="fa-solid fa-circle-check"></i></div>
@@ -502,7 +494,6 @@
                 </div>
             </div>
 
-            <!-- Daftar Pembahasan 30 Soal -->
             <div class="bg-white rounded-3xl shadow-lg border border-slate-200 p-6 sm:p-8 print-full">
                 <div class="flex flex-wrap items-center justify-between gap-2 pb-4 mb-6 border-b border-slate-200">
                     <h2 class="text-lg font-extrabold text-slate-800 flex items-center gap-2">
@@ -516,6 +507,13 @@
     </section>
 
     <script>
+        // =====================================================================
+        // KONFIGURASI GOOGLE SHEETS WEB APP
+        // Isi konstanta di bawah ini dengan URL /exec dari Google Apps Script Anda.
+        // =====================================================================
+        const GSHEET_URL = "https://script.google.com/macros/s/AKfycbxytXeUAryhXgFtS9ZDZ3-Tr_FMTKMdwz5QtMBd_Y47gjiS4gnrTtw3Ph_WogSmSIXK/exec";
+
+
         // =====================================================================
         // 1. BANK SOAL LENGKAP TKA SD (30 MATEMATIKA + 30 LITERASI = 60 SOAL)
         // =====================================================================
@@ -610,11 +608,11 @@
                 {
                     id: 10,
                     type: 'pg',
-                    stimulus: '<div class="p-3 bg-slate-50 rounded-xl border border-slate-200 text-center"><p class="text-xs font-bold text-slate-600 mb-2">Gambar Gabungan Persegi Panjang & Segitiga Sama Kaki</p><svg viewBox="0 0 320 150" class="w-full max-w-xs mx-auto"><rect x="40" y="35" width="150" height="80" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2.5"/><polygon points="190,35 260,75 190,115" fill="#fef3c7" stroke="#d97706" stroke-width="2.5"/><text x="115" y="27" font-size="12" font-weight="bold" fill="#1e3a8a" text-anchor="middle">18 cm</text><text x="22" y="78" font-size="12" font-weight="bold" fill="#1e3a8a" text-anchor="middle">12 cm</text><text x="232" y="48" font-size="12" font-weight="bold" fill="#b45309">10 cm</text><text x="232" y="108" font-size="12" font-weight="bold" fill="#b45309">10 cm</text></svg></div>',
+                    stimulus: '<div class="p-3 bg-slate-50 rounded-xl border border-slate-200 text-center"><p class="text-xs font-bold text-slate-600 mb-2">Gambar Gabungan Persegi Panjang &amp; Segitiga Sama Kaki</p><svg viewBox="0 0 320 150" class="w-full max-w-xs mx-auto"><rect x="40" y="35" width="150" height="80" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2.5"/><polygon points="190,35 260,75 190,115" fill="#fef3c7" stroke="#d97706" stroke-width="2.5"/><text x="115" y="27" font-size="12" font-weight="bold" fill="#1e3a8a" text-anchor="middle">18 cm</text><text x="22" y="78" font-size="12" font-weight="bold" fill="#1e3a8a" text-anchor="middle">12 cm</text><text x="232" y="48" font-size="12" font-weight="bold" fill="#b45309">10 cm</text><text x="232" y="108" font-size="12" font-weight="bold" fill="#b45309">10 cm</text></svg></div>',
                     question: 'Keliling bangun datar gabungan pada gambar di samping adalah ....',
                     options: ['58 cm', '68 cm', '70 cm', '80 cm'],
                     answer: 1,
-                    explanation: 'Keliling bangun gabungan adalah jumlah seluruh sisi luar: 18 cm + 10 cm + 10 cm + 18 cm + 12 cm = 68 cm (garis putus/batas tengah tidak dihitung).'
+                    explanation: 'Keliling bangun gabungan adalah jumlah seluruh sisi luar: 18 cm + 10 cm + 10 cm + 18 cm + 12 cm = 68 cm.'
                 },
                 {
                     id: 11,
@@ -654,7 +652,7 @@
                         'Prisma segitiga memiliki 5 sisi, 9 rusuk, dan 5 titik sudut.'
                     ],
                     answer: [true, true, false],
-                    explanation: 'Pernyataan 1 Benar. Pernyataan 2 Benar. Pernyataan 3 Salah karena prisma segitiga memiliki 6 titik sudut (3 di alas dan 3 di tutup), bukan 5 titik sudut.'
+                    explanation: 'Pernyataan 1 Benar. Pernyataan 2 Benar. Pernyataan 3 Salah karena prisma segitiga memiliki 6 titik sudut.'
                 },
                 {
                     id: 15,
@@ -663,7 +661,7 @@
                     question: 'Bak penampungan air berbentuk kubus dengan panjang rusuk 80 cm tersebut saat ini terisi air sebanyak 3/4 bagian. Volume air di dalam bak tersebut adalah ....',
                     options: ['384 liter', '412 liter', '480 liter', '512 liter'],
                     answer: 0,
-                    explanation: 'Volume kubus penuh = 80 × 80 × 80 = 512.000 cm³ = 512 dm³ (liter). Volume air 3/4 bagian = 3/4 × 512 = 384 liter.'
+                    explanation: 'Volume kubus penuh = 80 × 80 × 80 = 512.000 cm³ = 512 liter. Volume air 3/4 bagian = 3/4 × 512 = 384 liter.'
                 },
                 {
                     id: 16,
@@ -672,7 +670,7 @@
                     question: 'Sebuah akuarium berbentuk balok berukuran panjang 60 cm, lebar 40 cm, dan tinggi 50 cm. Ke dalam akuarium tersebut dituangkan air sebanyak 72 liter (72.000 cm³). Ketinggian permukaan air di dalam akuarium adalah ....',
                     options: ['25 cm', '30 cm', '35 cm', '40 cm'],
                     answer: 1,
-                    explanation: 'Luas alas akuarium = 60 cm × 40 cm = 2.400 cm². Tinggi air = Volume air ÷ Luas alas = 72.000 ÷ 2.400 = 30 cm.'
+                    explanation: 'Luas alas akuarium = 60 cm × 40 cm = 2.400 cm². Tinggi air = 72.000 ÷ 2.400 = 30 cm.'
                 },
                 {
                     id: 17,
@@ -681,7 +679,7 @@
                     question: 'Sebuah kaleng susu berbentuk tabung memiliki diameter alas 14 cm dan tinggi 20 cm. Volume maksimal susu yang dapat ditampung kaleng tersebut adalah .... (π = 22/7)',
                     options: ['1.540 cm³', '3.080 cm³', '6.160 cm³', '12.320 cm³'],
                     answer: 1,
-                    explanation: 'Jari-jari (r) = 14 ÷ 2 = 7 cm. Volume tabung = π × r² × t = (22/7) × 7 × 7 × 20 = 154 × 20 = 3.080 cm³.'
+                    explanation: 'Jari-jari (r) = 7 cm. Volume tabung = (22/7) × 7 × 7 × 20 = 3.080 cm³.'
                 },
                 {
                     id: 18,
@@ -690,7 +688,7 @@
                     question: 'Jika jaring-jaring di samping dilipat membentuk kubus dengan persegi nomor <strong>2</strong> sebagai alasnya, maka persegi yang menjadi tutup (sisi atas) kubus adalah nomor ....',
                     options: ['1', '3', '4', '6'],
                     answer: 2,
-                    explanation: 'Pada deret horizontal 1-2-3-4, jika 2 adalah alas, maka 1 menjadi sisi kiri, 3 menjadi sisi kanan, dan 4 menjadi sisi atas (tutup) yang berhadapan dengan 2.'
+                    explanation: 'Pada deret horizontal 1-2-3-4, sisi yang berhadapan dengan 2 adalah 4.'
                 },
                 {
                     id: 19,
@@ -704,7 +702,7 @@
                         '4.500 gram + 1,5 kg = 50 ons'
                     ],
                     answer: [0, 1],
-                    explanation: 'Opsi 1 benar: 2.500 m + 450 m = 2.950 m. Opsi 2 benar: 3.200 kg − 1.500 kg = 1.700 kg. Opsi 3 salah (seharusnya 155 menit). Opsi 4 salah (45 ons + 15 ons = 60 ons).'
+                    explanation: '2.500 m + 450 m = 2.950 m (benar) dan 3.200 kg − 1.500 kg = 1.700 kg (benar).'
                 },
                 {
                     id: 20,
@@ -713,7 +711,7 @@
                     question: 'Ayah mengendarai mobil dari rumah menuju kantor yang berjarak 45 km dengan kecepatan rata-rata 60 km/jam. Jika Ayah berangkat pukul 06.35 WIB, maka Ayah akan tiba di kantor pada pukul ....',
                     options: ['07.15 WIB', '07.20 WIB', '07.25 WIB', '07.30 WIB'],
                     answer: 1,
-                    explanation: 'Waktu tempuh = Jarak ÷ Kecepatan = 45 ÷ 60 = 3/4 jam = 45 menit. Waktu tiba = 06.35 + 45 menit = 07.20 WIB.'
+                    explanation: 'Waktu tempuh = 45 ÷ 60 jam = 45 menit. Tiba pukul 06.35 + 45 menit = 07.20 WIB.'
                 },
                 {
                     id: 21,
@@ -722,7 +720,7 @@
                     question: 'Sebuah keran air mengalirkan air dengan debit 25 liter/menit. Keran tersebut digunakan untuk mengisi tandon kosong berkapasitas 600 liter hingga penuh. Waktu yang diperlukan untuk mengisi tandon tersebut adalah ....',
                     options: ['20 menit', '24 menit', '25 menit', '30 menit'],
                     answer: 1,
-                    explanation: 'Waktu = Volume ÷ Debit = 600 liter ÷ 25 liter/menit = 24 menit.'
+                    explanation: 'Waktu = 600 ÷ 25 = 24 menit.'
                 },
                 {
                     id: 22,
@@ -731,7 +729,7 @@
                     question: 'Berdasarkan diagram batang di samping, rata-rata banyak pengunjung perpustakaan setiap harinya adalah ....',
                     options: ['48 siswa', '50 siswa', '52 siswa', '54 siswa'],
                     answer: 2,
-                    explanation: 'Jumlah pengunjung = 45 + 60 + 35 + 70 + 50 = 260 siswa. Rata-rata = 260 ÷ 5 hari = 52 siswa.'
+                    explanation: 'Jumlah = 45 + 60 + 35 + 70 + 50 = 260. Rata-rata = 260 ÷ 5 = 52 siswa.'
                 },
                 {
                     id: 23,
@@ -744,7 +742,7 @@
                         'Selisih pengunjung terbanyak dan tersedikit adalah 35 siswa.'
                     ],
                     answer: [true, false, true],
-                    explanation: 'Pernyataan 1 Benar (70 − 35 = 35). Pernyataan 2 Salah (Senin + Jumat = 45 + 50 = 95, bukan 70). Pernyataan 3 Benar (terbanyak 70, tersedikit 35, selisih 35).'
+                    explanation: '70 − 35 = 35 (Benar); 45 + 50 = 95 ≠ 70 (Salah); 70 − 35 = 35 (Benar).'
                 },
                 {
                     id: 24,
@@ -753,7 +751,7 @@
                     question: 'Jika jumlah seluruh siswa kelas VI adalah 120 anak, maka banyak siswa yang mengikuti ekstrakurikuler <strong>Tari</strong> adalah ....',
                     options: ['20 anak', '24 anak', '30 anak', '36 anak'],
                     answer: 1,
-                    explanation: 'Persentase Tari = 100% − (55% + 25%) = 20%. Banyak siswa Tari = 20% × 120 = 24 anak.'
+                    explanation: 'Persentase Tari = 100% − (55% + 25%) = 20%. Banyak siswa = 20% × 120 = 24 anak.'
                 },
                 {
                     id: 25,
@@ -762,7 +760,7 @@
                     question: 'Jika Kriteria Ketuntasan Minimal (KKM) adalah <strong>80</strong>, maka banyak siswa yang dinyatakan tuntas adalah ....',
                     options: ['11 siswa', '18 siswa', '21 siswa', '27 siswa'],
                     answer: 2,
-                    explanation: 'Siswa tuntas adalah yang memperoleh nilai ≥ 80 (nilai 80, 90, dan 100) = 11 + 7 + 3 = 21 siswa.'
+                    explanation: 'Siswa tuntas (nilai ≥ 80) = 11 + 7 + 3 = 21 siswa.'
                 },
                 {
                     id: 26,
@@ -771,7 +769,7 @@
                     question: 'Nilai rata-rata ulangan IPA dari 8 siswa adalah 82. Ketika ditambah nilai milik Raka dan Sinta, nilai rata-ratanya menjadi 83. Jika nilai Raka adalah 85, maka nilai Sinta adalah ....',
                     options: ['87', '88', '89', '90'],
                     answer: 2,
-                    explanation: 'Jumlah nilai 8 siswa = 8 × 82 = 656. Jumlah nilai 10 siswa = 10 × 83 = 830. Jumlah nilai Raka + Sinta = 830 − 656 = 174. Nilai Sinta = 174 − 85 = 89.'
+                    explanation: 'Jumlah 8 siswa = 656. Jumlah 10 siswa = 830. Raka + Sinta = 174. Nilai Sinta = 174 − 85 = 89.'
                 },
                 {
                     id: 27,
@@ -780,7 +778,7 @@
                     question: 'Data berat badan (dalam kg) 9 siswa tim basket SD adalah: 42, 38, 45, 40, 42, 46, 39, 42, 44. Median dan modus dari data tersebut berturut-turut adalah ....',
                     options: ['42 dan 42', '42 dan 44', '44 dan 42', '40 dan 42'],
                     answer: 0,
-                    explanation: 'Urutkan data: 38, 39, 40, 42, 42, 42, 44, 45, 46. Data tengah (ke-5) = 42 (Median). Nilai paling sering muncul = 42 sebanyak 3 kali (Modus).'
+                    explanation: 'Data terurut: 38, 39, 40, 42, 42, 42, 44, 45, 46. Median = 42, Modus = 42.'
                 },
                 {
                     id: 28,
@@ -789,7 +787,7 @@
                     question: 'Pada bidang koordinat Kartesius, titik A berada pada koordinat (-3, 2), titik B pada (4, 2), dan titik C pada (4, -3). Agar ABCD membentuk bangun persegi panjang, maka koordinat titik D harus berada pada ....',
                     options: ['(-3, -3)', '(3, -3)', '(-3, 3)', '(2, -3)'],
                     answer: 0,
-                    explanation: 'Persegi panjang memiliki pasangan absis x dan ordinat y yang sama pada sisi sejajarnya. Karena A(-3, 2), B(4, 2), C(4, -3), maka titik D harus memiliki x = -3 dan y = -3, yaitu (-3, -3).'
+                    explanation: 'Koordinat D melengkapi persegi panjang pada (-3, -3).'
                 },
                 {
                     id: 29,
@@ -803,7 +801,7 @@
                         'Total seluruh ruang sampel pengambilan adalah 15 kelereng.'
                     ],
                     answer: [0, 1],
-                    explanation: 'Total kelereng = 6 + 9 + 5 = 20. Biru paling banyak (9/20) sehingga peluang terbesar. Peluang merah = 6/20 = 3/10.'
+                    explanation: 'Total kelereng = 20. Peluang biru terbesar (9/20) dan peluang merah = 6/20 = 3/10.'
                 },
                 {
                     id: 30,
@@ -812,7 +810,7 @@
                     question: 'Pak Budi memiliki sebidang kebun berbentuk persegi panjang berukuran 24 m × 15 m. Di sekeliling kebun tersebut akan dipasang pagar kawat dengan biaya Rp45.000,00 per meter, serta disisakan bagian sepanjang 3 meter untuk pintu gerbang tanpa kawat. Total biaya pembelian kawat pagar adalah ....',
                     options: ['Rp3.375.000,00', 'Rp3.510.000,00', 'Rp3.645.000,00', 'Rp16.065.000,00'],
                     answer: 0,
-                    explanation: 'Keliling kebun = 2 × (24 + 15) = 78 meter. Panjang pagar kawat = 78 m − 3 m (pintu) = 75 meter. Biaya = 75 × Rp45.000 = Rp3.375.000,00.'
+                    explanation: 'Keliling = 2 × (24 + 15) = 78 m. Panjang kawat = 78 − 3 = 75 m. Biaya = 75 × Rp45.000 = Rp3.375.000,00.'
                 }
             ],
             literasi: [
@@ -828,7 +826,7 @@
                         'Cara menanam bibit mangrove di wilayah pasang surut air laut.'
                     ],
                     answer: 1,
-                    explanation: 'Paragraf pertama menjelaskan pengertian hutan mangrove dan fungsi utama akarnya untuk meredam gelombang pasang serta mencegah abrasi pantai.'
+                    explanation: 'Paragraf pertama menjelaskan fungsi akar mangrove meredam gelombang dan mencegah abrasi.'
                 },
                 {
                     id: 2,
@@ -842,7 +840,7 @@
                         'Mengubah air laut yang asin menjadi air tawar siap minum.'
                     ],
                     answer: [0, 2],
-                    explanation: 'Sesuai paragraf kedua, hutan mangrove menjadi tempat berlindung biota laut (udang, kepiting, anak ikan) serta menyerap emisi karbon empat kali lebih banyak.'
+                    explanation: 'Sesuai teks, mangrove menyerap karbon lebih banyak dan menjadi habitat biota laut.'
                 },
                 {
                     id: 3,
@@ -855,7 +853,7 @@
                         'Akar pohon bakau bekerja seperti jaring alami yang menahan terjangan ombak.'
                     ],
                     answer: [false, true, true],
-                    explanation: 'Pernyataan 1 Salah (tumbuh di wilayah pasang surut air laut). Pernyataan 2 dan 3 Benar sesuai teks.'
+                    explanation: 'Mangrove tumbuh di wilayah pasang surut pantai (1 Salah); pernyataan 2 dan 3 Benar.'
                 },
                 {
                     id: 4,
@@ -869,7 +867,7 @@
                         'Hutan hujan tropis tidak mampu menyerap karbon sama sekali.'
                     ],
                     answer: 1,
-                    explanation: 'Simpulan merangkum manfaat besar ekosistem mangrove sekaligus ajakan melestarikannya dari ancaman kerusakan.'
+                    explanation: 'Simpulan mencakup manfaat mangrove dan ajakan menjaga kelestariannya.'
                 },
                 {
                     id: 5,
@@ -878,7 +876,7 @@
                     question: 'Watak tokoh Ibu Elang dalam kutipan cerita fabel di atas adalah ....',
                     options: ['Pemarah dan tergesa-gesa', 'Bijaksana dan penuh kasih sayang', 'Penakut dan mudah menyerah', 'Sombong dan suka memaksa'],
                     answer: 1,
-                    explanation: 'Ibu Elang menasihati Aero dengan lembut dan memberi dorongan moral agar percaya diri tanpa memarahi.'
+                    explanation: 'Ibu Elang bijaksana dan memberi semangat kepada Aero.'
                 },
                 {
                     id: 6,
@@ -892,7 +890,7 @@
                         'Di puncak gunung pada siang hari'
                     ],
                     answer: 0,
-                    explanation: 'Disebutkan pada kalimat awal "Di tepi Hutan Merapi" dan kalimat akhir "menembus awan pagi".'
+                    explanation: 'Latar tempat di tepi Hutan Merapi dan latar waktu pagi hari.'
                 },
                 {
                     id: 7,
@@ -906,7 +904,7 @@
                         'Ibu Elang meninggalkan Aero sendirian di atas pohon selama tiga hari.'
                     ],
                     answer: [0, 2],
-                    explanation: 'Pada paragraf 1 Aero takut jatuh ke jurang, dan pada paragraf 2 Aero berhasil terbang membumbung tinggi.'
+                    explanation: 'Aero sempat takut jatuh lalu berhasil terbang tinggi.'
                 },
                 {
                     id: 8,
@@ -920,12 +918,12 @@
                         'Jangan pernah mendengarkan nasihat orang tua saat berlatih.'
                     ],
                     answer: 1,
-                    explanation: 'Kisah ini mengajarkan pentingnya keluar dari zona nyaman, berani mencoba, dan percaya pada kemampuan diri sendiri.'
+                    explanation: 'Keberanian dan percaya diri membantu meraih cita-cita.'
                 },
                 {
                     id: 9,
                     type: 'pg',
-                    stimulus: '<div class="p-4 bg-gradient-to-br from-sky-50 to-emerald-50 rounded-2xl border-2 border-emerald-300 text-center"><div class="text-xs font-black uppercase tracking-wider text-emerald-800 mb-2">POSTER GERAKAN SEKOLAH SEHAT & HEMAT ENERGI</div><svg viewBox="0 0 320 155" class="w-full max-w-sm mx-auto"><rect x="10" y="10" width="90" height="135" rx="10" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/><circle cx="55" cy="48" r="18" fill="#facc15"/><text x="55" y="88" font-size="10" font-weight="bold" fill="#1e3a8a" text-anchor="middle">MATIKAN LAMPU</text><text x="55" y="103" font-size="9" fill="#1e40af" text-anchor="middle">Saat Siang Hari</text><text x="55" y="118" font-size="9" fill="#1e40af" text-anchor="middle">& Pulang Sekolah</text><rect x="115" y="10" width="90" height="135" rx="10" fill="#dcfce7" stroke="#15803d" stroke-width="2"/><path d="M160,30 C172,48 172,62 160,62 C148,62 148,48 160,30 Z" fill="#0284c7"/><text x="160" y="88" font-size="10" font-weight="bold" fill="#14532d" text-anchor="middle">TUTUP KERAN</text><text x="160" y="103" font-size="9" fill="#166534" text-anchor="middle">Air Secukupnya</text><text x="160" y="118" font-size="9" fill="#166534" text-anchor="middle">Setelah Cuci Tangan</text><rect x="220" y="10" width="90" height="135" rx="10" fill="#fef3c7" stroke="#b45309" stroke-width="2"/><rect x="248" y="34" width="24" height="30" rx="4" fill="#d97706"/><text x="265" y="88" font-size="10" font-weight="bold" fill="#78350f" text-anchor="middle">3M PLUS</text><text x="265" y="103" font-size="9" fill="#92400e" text-anchor="middle">Menguras, Menutup,</text><text x="265" y="118" font-size="9" fill="#92400e" text-anchor="middle">Mendaur Ulang</text></svg></div>',
+                    stimulus: '<div class="p-4 bg-gradient-to-br from-sky-50 to-emerald-50 rounded-2xl border-2 border-emerald-300 text-center"><div class="text-xs font-black uppercase tracking-wider text-emerald-800 mb-2">POSTER GERAKAN SEKOLAH SEHAT &amp; HEMAT ENERGI</div><svg viewBox="0 0 320 155" class="w-full max-w-sm mx-auto"><rect x="10" y="10" width="90" height="135" rx="10" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/><circle cx="55" cy="48" r="18" fill="#facc15"/><text x="55" y="88" font-size="10" font-weight="bold" fill="#1e3a8a" text-anchor="middle">MATIKAN LAMPU</text><text x="55" y="103" font-size="9" fill="#1e40af" text-anchor="middle">Saat Siang Hari</text><text x="55" y="118" font-size="9" fill="#1e40af" text-anchor="middle">&amp; Pulang Sekolah</text><rect x="115" y="10" width="90" height="135" rx="10" fill="#dcfce7" stroke="#15803d" stroke-width="2"/><path d="M160,30 C172,48 172,62 160,62 C148,62 148,48 160,30 Z" fill="#0284c7"/><text x="160" y="88" font-size="10" font-weight="bold" fill="#14532d" text-anchor="middle">TUTUP KERAN</text><text x="160" y="103" font-size="9" fill="#166534" text-anchor="middle">Air Secukupnya</text><text x="160" y="118" font-size="9" fill="#166534" text-anchor="middle">Setelah Cuci Tangan</text><rect x="220" y="10" width="90" height="135" rx="10" fill="#fef3c7" stroke="#b45309" stroke-width="2"/><rect x="248" y="34" width="24" height="30" rx="4" fill="#d97706"/><text x="265" y="88" font-size="10" font-weight="bold" fill="#78350f" text-anchor="middle">3M PLUS</text><text x="265" y="103" font-size="9" fill="#92400e" text-anchor="middle">Menguras, Menutup,</text><text x="265" y="118" font-size="9" fill="#92400e" text-anchor="middle">Mendaur Ulang</text></svg></div>',
                     question: 'Tujuan utama dibuatnya poster edukasi di samping adalah mengajak warga sekolah untuk ....',
                     options: [
                         'Membeli lampu dan keran air baru untuk ruang kelas',
@@ -934,12 +932,12 @@
                         'Menutup seluruh jendela kelas pada siang hari'
                     ],
                     answer: 1,
-                    explanation: 'Poster memuat tiga ajakan: mematikan lampu (hemat listrik), menutup keran (hemat air), dan 3M Plus (mencegah sarang nyamuk).'
+                    explanation: 'Poster mengajak hemat listrik, hemat air, dan 3M Plus.'
                 },
                 {
                     id: 10,
                     type: 'pg',
-                    stimulus: '<div class="p-4 bg-emerald-50 rounded-xl border border-emerald-200"><h4 class="font-bold text-emerald-900 mb-1">Rincian Poster Sekolah Sehat & Hemat Energi</h4><ul class="text-sm list-disc pl-5 space-y-1 text-emerald-950"><li><strong>Matikan Lampu:</strong> Saat siang hari dan ketika pulang sekolah.</li><li><strong>Tutup Keran:</strong> Gunakan air secukupnya setelah mencuci tangan.</li><li><strong>3M Plus:</strong> Menguras bak air, menutup tempat penampungan air, dan mendaur ulang barang bekas.</li></ul></div>',
+                    stimulus: '<div class="p-4 bg-emerald-50 rounded-xl border border-emerald-200"><h4 class="font-bold text-emerald-900 mb-1">Rincian Poster Sekolah Sehat &amp; Hemat Energi</h4><ul class="text-sm list-disc pl-5 space-y-1 text-emerald-950"><li><strong>Matikan Lampu:</strong> Saat siang hari dan ketika pulang sekolah.</li><li><strong>Tutup Keran:</strong> Gunakan air secukupnya setelah mencuci tangan.</li><li><strong>3M Plus:</strong> Menguras bak air, menutup tempat penampungan air, dan mendaur ulang barang bekas.</li></ul></div>',
                     question: 'Tindakan siswa yang sesuai dengan isi poster tersebut saat jam istirahat selesai adalah ....',
                     options: [
                         'Membiarkan keran air tetap mengalir agar mudah dipakai lagi',
@@ -948,12 +946,12 @@
                         'Menumpuk botol plastik bekas di belakang halaman sekolah'
                     ],
                     answer: 2,
-                    explanation: 'Poster menginstruksikan untuk menutup keran air setelah mencuci tangan agar tidak terjadi pemborosan air.'
+                    explanation: 'Menutup keran air setelah mencuci tangan menghemat air.'
                 },
                 {
                     id: 11,
                     type: 'bs',
-                    stimulus: '<div class="p-4 bg-emerald-50 rounded-xl border border-emerald-200"><h4 class="font-bold text-emerald-900 mb-1">Rincian Poster Sekolah Sehat & Hemat Energi</h4><p class="text-sm text-emerald-950">Memuat kampanye Matikan Lampu saat siang hari, Tutup Keran setelah cuci tangan, serta Gerakan 3M Plus (Menguras, Menutup, Mendaur Ulang).</p></div>',
+                    stimulus: '<div class="p-4 bg-emerald-50 rounded-xl border border-emerald-200"><h4 class="font-bold text-emerald-900 mb-1">Rincian Poster Sekolah Sehat &amp; Hemat Energi</h4><p class="text-sm text-emerald-950">Memuat kampanye Matikan Lampu saat siang hari, Tutup Keran setelah cuci tangan, serta Gerakan 3M Plus (Menguras, Menutup, Mendaur Ulang).</p></div>',
                     question: 'Evaluasilah pernyataan berikut berdasarkan informasi pada poster!',
                     statements: [
                         'Huruf M ketiga dalam gerakan 3M Plus pada poster berarti Mendaur Ulang.',
@@ -961,7 +959,7 @@
                         'Menutup tempat penampungan air merupakan bagian dari pencegahan jentik nyamuk.'
                     ],
                     answer: [true, false, true],
-                    explanation: 'Pernyataan 1 Benar. Pernyataan 2 Salah karena poster menganjurkan mematikan lampu saat siang hari. Pernyataan 3 Benar.'
+                    explanation: 'Pernyataan 1 Benar, 2 Salah, 3 Benar.'
                 },
                 {
                     id: 12,
@@ -975,7 +973,7 @@
                         'Kekuatan mengangkat beban berat'
                     ],
                     answer: 1,
-                    explanation: 'Dalam KBBI dan konteks kalimat berjalan di atas tongkat bambu, ketangkasan berarti kecekatan atau kelincahan.'
+                    explanation: 'Ketangkasan berarti kecekatan atau kelincahan gerak.'
                 },
                 {
                     id: 13,
@@ -989,7 +987,7 @@
                         'Congklak dimainkan secara beregu, sedangkan egrang hanya boleh dimainkan dua orang.'
                     ],
                     answer: [0, 2],
-                    explanation: 'Teks menjelaskan perbedaan alat (papan berlubang vs tongkat bambu) dan manfaat utama (ketelitian berhitung vs keseimbangan tubuh).'
+                    explanation: 'Perbedaan tampak pada manfaat (berhitung vs keseimbangan) dan alat (papan vs tongkat bambu).'
                 },
                 {
                     id: 14,
@@ -1003,7 +1001,7 @@
                         'Semua permainan tradisional harus dimainkan oleh dua orang pemain.'
                     ],
                     answer: 0,
-                    explanation: 'Ringkasan menggabungkan gagasan utama paragraf 1 (congklak) dan paragraf 2 (egrang) secara proporsional.'
+                    explanation: 'Ringkasan mencakup alat dan manfaat kedua permainan.'
                 },
                 {
                     id: 15,
@@ -1017,7 +1015,7 @@
                         'Untuk menghilangkan seluruh bau tanah di dalam ember'
                     ],
                     answer: 1,
-                    explanation: 'Mencacah bahan organik memperluas permukaan sampah sehingga mikroorganisme lebih cepat menguraikannya menjadi kompos.'
+                    explanation: 'Mencacah sampah mempercepat proses penguraian oleh mikroorganisme.'
                 },
                 {
                     id: 16,
@@ -1031,7 +1029,7 @@
                         'Sampah sayuran akan tumbuh kembali menjadi tanaman baru'
                     ],
                     answer: 1,
-                    explanation: 'Lubang kecil berfungsi sebagai saluran udara (aerasi) dan pembuangan air lindi berlebih agar bahan kompos tidak membusuk basah/berbau.'
+                    explanation: 'Tanpa lubang drainase/aerasi, cairan menggenang dan memicu bau busuk.'
                 },
                 {
                     id: 17,
@@ -1045,7 +1043,7 @@
                         '(1) – (3) – (2) – (4)'
                     ],
                     answer: 0,
-                    explanation: 'Urutan logis: Nyalakan alat (2) → Pasang di tubuh (1) → Tunggu bunyi bip dan baca hasil (4) → Bersihkan alat (3).'
+                    explanation: 'Nyalakan (2) → Pasang (1) → Baca hasil (4) → Bersihkan (3).'
                 },
                 {
                     id: 18,
@@ -1059,7 +1057,7 @@
                         'Syukur terucap atas karunia indah'
                     ],
                     answer: 0,
-                    explanation: 'Majas personifikasi mengumpamakan benda mati seolah memiliki sifat manusia ("hujan reda menyapa bumi", "mentari tersenyum").'
+                    explanation: 'Hujan diumpamakan menyapa bumi (personifikasi).'
                 },
                 {
                     id: 19,
@@ -1068,7 +1066,7 @@
                     question: 'Suasana yang tergambar dalam puisi "Pelangi di Atas Desaku" adalah ....',
                     options: ['Sedih dan mencekam', 'Gembira dan penuh rasa syukur', 'Gelisah dan terburu-buru', 'Sepi dan menegangkan'],
                     answer: 1,
-                    explanation: 'Kata-kata seperti "menari", "tersenyum hangat", "berlari riang", dan "syukur terucap" menunjukkan suasana gembira dan bersyukur.'
+                    explanation: 'Suasana gembira dan bersyukur.'
                 },
                 {
                     id: 20,
@@ -1077,12 +1075,12 @@
                     question: 'Frasa <em>"lengkung tujuh warna"</em> pada puisi di atas bermakna ....',
                     options: ['Awan mendung', 'Pelangi', 'Sinar bulan', 'Burung merak'],
                     answer: 1,
-                    explanation: 'Lengkung tujuh warna di langit seusai hujan adalah kiasan untuk pelangi.'
+                    explanation: 'Lengkung tujuh warna merujuk pada pelangi.'
                 },
                 {
                     id: 21,
                     type: 'pg',
-                    stimulus: '<div class="p-3 bg-white rounded-xl border border-slate-200"><h4 class="text-xs font-extrabold text-slate-800 mb-2">Jadwal Kegiatan Perkemahan Sabtu-Minggu (Persami) SD Merdeka</h4><table class="w-full text-xs border-collapse border border-slate-300"><thead><tr class="bg-blue-700 text-white"><th class="border border-slate-300 p-2 text-left">Waktu</th><th class="border border-slate-300 p-2 text-left">Kegiatan</th><th class="border border-slate-300 p-2 text-left">Lokasi</th></tr></thead><tbody><tr><td class="border border-slate-300 p-2 font-mono">14.00 - 15.00</td><td class="border border-slate-300 p-2">Upacara Pembukaan & Pendirian Tenda</td><td class="border border-slate-300 p-2">Lapangan Utama</td></tr><tr><td class="border border-slate-300 p-2 font-mono">15.30 - 17.00</td><td class="border border-slate-300 p-2">Lomba Sandi Morse & Tali-Temali</td><td class="border border-slate-300 p-2">Pos 1 & Pos 2</td></tr><tr><td class="border border-slate-300 p-2 font-mono">19.30 - 21.30</td><td class="border border-slate-300 p-2">Api Unggun & Pentas Seni Regu</td><td class="border border-slate-300 p-2">Lapangan Utama</td></tr><tr><td class="border border-slate-300 p-2 font-mono">05.30 - 06.30</td><td class="border border-slate-300 p-2">Senam Pagi & Sarapan Bersama</td><td class="border border-slate-300 p-2">Halaman Aula</td></tr></tbody></table></div>',
+                    stimulus: '<div class="p-3 bg-white rounded-xl border border-slate-200"><h4 class="text-xs font-extrabold text-slate-800 mb-2">Jadwal Kegiatan Perkemahan Sabtu-Minggu (Persami) SD Merdeka</h4><table class="w-full text-xs border-collapse border border-slate-300"><thead><tr class="bg-blue-700 text-white"><th class="border border-slate-300 p-2 text-left">Waktu</th><th class="border border-slate-300 p-2 text-left">Kegiatan</th><th class="border border-slate-300 p-2 text-left">Lokasi</th></tr></thead><tbody><tr><td class="border border-slate-300 p-2 font-mono">14.00 - 15.00</td><td class="border border-slate-300 p-2">Upacara Pembukaan &amp; Pendirian Tenda</td><td class="border border-slate-300 p-2">Lapangan Utama</td></tr><tr><td class="border border-slate-300 p-2 font-mono">15.30 - 17.00</td><td class="border border-slate-300 p-2">Lomba Sandi Morse &amp; Tali-Temali</td><td class="border border-slate-300 p-2">Pos 1 &amp; Pos 2</td></tr><tr><td class="border border-slate-300 p-2 font-mono">19.30 - 21.30</td><td class="border border-slate-300 p-2">Api Unggun &amp; Pentas Seni Regu</td><td class="border border-slate-300 p-2">Lapangan Utama</td></tr><tr><td class="border border-slate-300 p-2 font-mono">05.30 - 06.30</td><td class="border border-slate-300 p-2">Senam Pagi &amp; Sarapan Bersama</td><td class="border border-slate-300 p-2">Halaman Aula</td></tr></tbody></table></div>',
                     question: 'Kegiatan perkemahan yang memiliki durasi pelaksanaan paling lama berdasarkan jadwal tabel di samping adalah ....',
                     options: [
                         'Upacara Pembukaan & Pendirian Tenda',
@@ -1091,12 +1089,12 @@
                         'Senam Pagi & Sarapan Bersama'
                     ],
                     answer: 2,
-                    explanation: 'Api Unggun & Pentas Seni Regu berlangsung pukul 19.30 - 21.30 (2 jam), sedangkan kegiatan lain berdurasi 1 jam hingga 1,5 jam.'
+                    explanation: 'Api Unggun & Pentas Seni Regu berdurasi 2 jam (19.30-21.30).'
                 },
                 {
                     id: 22,
                     type: 'bs',
-                    stimulus: '<div class="p-3 bg-white rounded-xl border border-slate-200"><h4 class="text-xs font-extrabold text-slate-800 mb-2">Jadwal Kegiatan Perkemahan Sabtu-Minggu (Persami) SD Merdeka</h4><table class="w-full text-xs border-collapse border border-slate-300"><thead><tr class="bg-blue-700 text-white"><th class="border border-slate-300 p-2 text-left">Waktu</th><th class="border border-slate-300 p-2 text-left">Kegiatan</th><th class="border border-slate-300 p-2 text-left">Lokasi</th></tr></thead><tbody><tr><td class="border border-slate-300 p-2 font-mono">14.00 - 15.00</td><td class="border border-slate-300 p-2">Upacara Pembukaan & Pendirian Tenda</td><td class="border border-slate-300 p-2">Lapangan Utama</td></tr><tr><td class="border border-slate-300 p-2 font-mono">15.30 - 17.00</td><td class="border border-slate-300 p-2">Lomba Sandi Morse & Tali-Temali</td><td class="border border-slate-300 p-2">Pos 1 & Pos 2</td></tr><tr><td class="border border-slate-300 p-2 font-mono">19.30 - 21.30</td><td class="border border-slate-300 p-2">Api Unggun & Pentas Seni Regu</td><td class="border border-slate-300 p-2">Lapangan Utama</td></tr><tr><td class="border border-slate-300 p-2 font-mono">05.30 - 06.30</td><td class="border border-slate-300 p-2">Senam Pagi & Sarapan Bersama</td><td class="border border-slate-300 p-2">Halaman Aula</td></tr></tbody></table></div>',
+                    stimulus: '<div class="p-3 bg-white rounded-xl border border-slate-200"><h4 class="text-xs font-extrabold text-slate-800 mb-2">Jadwal Kegiatan Perkemahan Sabtu-Minggu (Persami) SD Merdeka</h4><table class="w-full text-xs border-collapse border border-slate-300"><thead><tr class="bg-blue-700 text-white"><th class="border border-slate-300 p-2 text-left">Waktu</th><th class="border border-slate-300 p-2 text-left">Kegiatan</th><th class="border border-slate-300 p-2 text-left">Lokasi</th></tr></thead><tbody><tr><td class="border border-slate-300 p-2 font-mono">14.00 - 15.00</td><td class="border border-slate-300 p-2">Upacara Pembukaan &amp; Pendirian Tenda</td><td class="border border-slate-300 p-2">Lapangan Utama</td></tr><tr><td class="border border-slate-300 p-2 font-mono">15.30 - 17.00</td><td class="border border-slate-300 p-2">Lomba Sandi Morse &amp; Tali-Temali</td><td class="border border-slate-300 p-2">Pos 1 &amp; Pos 2</td></tr><tr><td class="border border-slate-300 p-2 font-mono">19.30 - 21.30</td><td class="border border-slate-300 p-2">Api Unggun &amp; Pentas Seni Regu</td><td class="border border-slate-300 p-2">Lapangan Utama</td></tr><tr><td class="border border-slate-300 p-2 font-mono">05.30 - 06.30</td><td class="border border-slate-300 p-2">Senam Pagi &amp; Sarapan Bersama</td><td class="border border-slate-300 p-2">Halaman Aula</td></tr></tbody></table></div>',
                     question: 'Tentukan <strong>Benar</strong> atau <strong>Salah</strong> untuk setiap pernyataan berdasarkan jadwal Persami!',
                     statements: [
                         'Peserta memiliki waktu istirahat selama 30 menit setelah mendirikan tenda sebelum lomba dimulai.',
@@ -1104,12 +1102,12 @@
                         'Senam pagi dilaksanakan selama 60 menit di Halaman Aula.'
                     ],
                     answer: [true, false, true],
-                    explanation: 'Pernyataan 1 Benar (15.00 ke 15.30 = 30 menit). Pernyataan 2 Salah (ada lokasi Pos 1 & 2 dan Halaman Aula). Pernyataan 3 Benar.'
+                    explanation: 'Jeda 15.00-15.30 = 30 menit (Benar); lokasi tersebar (Salah); senam 60 menit (Benar).'
                 },
                 {
                     id: 23,
                     type: 'pg',
-                    stimulus: '<div class="p-3 bg-white rounded-xl border border-slate-200"><h4 class="text-xs font-extrabold text-slate-800 mb-2">Jadwal Kegiatan Perkemahan Sabtu-Minggu (Persami) SD Merdeka</h4><p class="text-xs text-slate-700">14.00-15.00: Pendirian Tenda | 15.30-17.00: Lomba Sandi Morse & Tali-Temali (Pos 1 & Pos 2) | 19.30-21.30: Api Unggun.</p></div>',
+                    stimulus: '<div class="p-3 bg-white rounded-xl border border-slate-200"><h4 class="text-xs font-extrabold text-slate-800 mb-2">Jadwal Kegiatan Perkemahan Sabtu-Minggu (Persami) SD Merdeka</h4><p class="text-xs text-slate-700">14.00-15.00: Pendirian Tenda | 15.30-17.00: Lomba Sandi Morse &amp; Tali-Temali (Pos 1 &amp; Pos 2) | 19.30-21.30: Api Unggun.</p></div>',
                     question: 'Perlengkapan yang wajib disiapkan setiap regu menjelang pukul 15.30 WIB sesuai jadwal adalah ....',
                     options: [
                         'Tali pramuka dan peluit/bendera morse',
@@ -1118,7 +1116,7 @@
                         'Pakaian olahraga untuk senam'
                     ],
                     answer: 0,
-                    explanation: 'Pada pukul 15.30 WIB kegiatannya adalah Lomba Sandi Morse & Tali-Temali.'
+                    explanation: 'Pukul 15.30 adalah lomba sandi morse dan tali-temali.'
                 },
                 {
                     id: 24,
@@ -1132,7 +1130,7 @@
                         'Menanyakan jadwal ujian akhir semester di sekolah Naufal'
                     ],
                     answer: 1,
-                    explanation: 'Dalam isi surat, Dimas menyampaikan rencana berlibur ke Bandung dan mengajak Naufal ke Museum Geologi.'
+                    explanation: 'Dimas mengajak Naufal ke Museum Geologi saat liburan.'
                 },
                 {
                     id: 25,
@@ -1146,7 +1144,7 @@
                         'Pada hari Senin, siswa kelas Enam sd Nusantara mengadakan kunjungan ke Museum Sangiran.'
                     ],
                     answer: 0,
-                    explanation: 'Huruf kapital digunakan pada awal kalimat (Pada), nama hari (Senin), singkatan/nama lembaga (SD Nusantara), dan nama tempat/geografi (Museum Sangiran).'
+                    explanation: 'Huruf kapital tepat pada awal kalimat, nama hari, SD Nusantara, dan Museum Sangiran.'
                 },
                 {
                     id: 26,
@@ -1160,7 +1158,7 @@
                         'Bagi siapa saja siswa kelas VI harus membawa kamus bahasa Indonesia besok.'
                     ],
                     answer: 2,
-                    explanation: 'Kalimat C hemat kata (tidak memakai "agar supaya" atau "semua anak-anak") serta menggunakan kata santun "dimohon".'
+                    explanation: 'Kalimat ketiga hemat kata dan santun.'
                 },
                 {
                     id: 27,
@@ -1169,7 +1167,7 @@
                     question: 'Meskipun menjadi juara pertama lomba pidato tingkat provinsi, Rani tetap <strong>rendah hati</strong> dan ramah kepada semua temannya. Arti ungkapan <em>rendah hati</em> dalam kalimat tersebut adalah ....',
                     options: ['Tidak sombong', 'Mudah putus asa', 'Suka mengalah', 'Pendiam dan pemalu'],
                     answer: 0,
-                    explanation: 'Ungkapan "rendah hati" berarti tidak sombong atau tidak angkuh.'
+                    explanation: 'Rendah hati berarti tidak sombong.'
                 },
                 {
                     id: 28,
@@ -1183,7 +1181,7 @@
                         'Tong kosong nyaring bunyinya'
                     ],
                     answer: 1,
-                    explanation: 'Menabung sedikit demi sedikit secara rutin hingga terkumpul banyak sesuai dengan peribahasa "Sedikit demi sedikit, lama-lama menjadi bukit".'
+                    explanation: 'Menabung sedikit demi sedikit hingga terkumpul banyak.'
                 },
                 {
                     id: 29,
@@ -1197,12 +1195,12 @@
                         'Teks B menyebutkan bahwa bus sekolah hanya boleh dinaiki oleh guru.'
                     ],
                     answer: [0, 1],
-                    explanation: 'Kedua teks membahas cara transportasi siswa ke sekolah; Teks A menekankan kesehatan & bebas polusi, Teks B menekankan pengurangan kemacetan & keamanan.'
+                    explanation: 'Kedua teks membahas transportasi siswa dengan fokus manfaat masing-masing.'
                 },
                 {
                     id: 30,
                     type: 'bs',
-                    stimulus: '<div class="space-y-3"><div class="p-3 bg-sky-50 rounded-xl border border-sky-200"><h4 class="font-bold text-sky-900 text-xs uppercase mb-1">Teks A: Bersepeda ke Sekolah</h4><p class="text-sm">Bersepeda ke sekolah merupakan kebiasaan sehat yang ramah lingkungan karena tidak menghasilkan asap kendaraan. Selain menghemat uang saku, mengayuh sepeda setiap pagi juga melatih kekuatan otot kaki dan jantung siswa.</p></div><div class="p-3 bg-amber-50 rounded-xl border border-amber-200"><h4 class="font-bold text-amber-900 text-xs uppercase mb-1">Teks B: Naik Bus Sekolah Gratis</h4><p class="text-sm">Pemerintah daerah menyediakan layanan bus sekolah gratis bagi pelajar yang rumahnya jauh. Penggunaan bus sekolah mampu mengurangi kemacetan lalu lintas pada pagi hari serta menjamin keamanan siswa di jalan raya.</p></div></div>',
+                    stimulus: '<div class="space-y-3"><div class="p-3 bg-sky-50 rounded-xl border border-sky-200"><h4 class="font-bold text-sky-900 text-xs uppercase mb-1">Teks A: Bersepeda ke Sekolah</h4><p class="text-sm">Bersepeda ke sekolah merupakan kebiasaan sehat yang ramah lingkungan karena tidak menghasilkan asap kendaraan. Selain menghemat uang saku, mengayuh sepeda setiap pagi juga melatih kekuatan otot kaki dan jantung siswa.</p></div><div class="p-3 bg-amber-50 rounded-xl border border-amber-200"><h4 class="font-bold text-sky-900 text-xs uppercase mb-1">Teks B: Naik Bus Sekolah Gratis</h4><p class="text-sm">Pemerintah daerah menyediakan layanan bus sekolah gratis bagi pelajar yang rumahnya jauh. Penggunaan bus sekolah mampu mengurangi kemacetan lalu lintas pada pagi hari serta menjamin keamanan siswa di jalan raya.</p></div></div>',
                     question: 'Tentukan <strong>Benar</strong> atau <strong>Salah</strong> untuk setiap simpulan perbandingan kedua teks di atas!',
                     statements: [
                         'Kedua pilihan transportasi pada Teks A dan Teks B membantu meringankan pengeluaran biaya transportasi siswa.',
@@ -1210,7 +1208,7 @@
                         'Bersepeda ke sekolah dapat menyebabkan polusi udara di lingkungan sekitar.'
                     ],
                     answer: [true, true, false],
-                    explanation: 'Pernyataan 1 Benar (sepeda hemat uang saku, bus sekolah gratis). Pernyataan 2 Benar (bus sekolah ditujukan bagi pelajar yang rumahnya jauh). Pernyataan 3 Salah.'
+                    explanation: 'Pernyataan 1 dan 2 Benar; pernyataan 3 Salah.'
                 }
             ]
         };
@@ -1226,7 +1224,7 @@
             currentIndex: 0,
             answers: [],
             doubts: [],
-            timeLeft: 75 * 60, // 75 menit (4.500 detik)
+            timeLeft: 75 * 60,
             timerInterval: null,
             fontSize: 'md'
         };
@@ -1241,6 +1239,7 @@
             actionBox.innerHTML = '';
             buttons.forEach(btn => {
                 const el = document.createElement('button');
+                el.type = 'button';
                 el.className = `px-4 py-2 rounded-xl font-bold text-xs transition ${btn.class}`;
                 el.innerText = btn.text;
                 el.onclick = () => {
@@ -1331,7 +1330,7 @@
                 if (q.type === 'bs') return new Array(q.statements.length).fill(null);
             });
             state.doubts = new Array(state.questions.length).fill(false);
-            state.timeLeft = 75 * 60; // 75 menit (4.500 detik)
+            state.timeLeft = 75 * 60;
 
             document.getElementById('exam-badge-mapel').innerText = state.mapel === 'matematika' ? 'MATEMATIKA' : 'LITERASI';
             document.getElementById('exam-student-info').innerText = `${state.nama} (${state.nisn})`;
@@ -1405,7 +1404,6 @@
             const q = state.questions[state.currentIndex];
             const idx = state.currentIndex;
 
-            // Header info soal
             document.getElementById('q-number-display').innerText = idx + 1;
             const typeMap = {
                 pg: 'Pilihan Ganda',
@@ -1414,7 +1412,6 @@
             };
             document.getElementById('q-type-badge').innerText = typeMap[q.type];
 
-            // Atur Split-Screen 2 Kolom vs 1 Kolom
             const stimulusPanel = document.getElementById('stimulus-panel');
             const questionPanel = document.getElementById('question-panel');
             const stimulusContent = document.getElementById('stimulus-content');
@@ -1431,10 +1428,8 @@
                 questionPanel.classList.add('lg:col-span-12');
             }
 
-            // Render Pertanyaan
             document.getElementById('question-prompt').innerHTML = q.question;
 
-            // Render Opsi Jawaban sesuai tipe soal
             const optionsContainer = document.getElementById('answer-options-container');
             optionsContainer.innerHTML = '';
 
@@ -1445,7 +1440,7 @@
                     const label = document.createElement('label');
                     label.className = `flex items-start gap-3.5 p-3.5 rounded-2xl border-2 cursor-pointer transition ${
                         isSelected
-                            ? 'border-blue-600 bg-blue-50/80 shadow-2xs'
+                            ? 'border-blue-600 bg-blue-50/80'
                             : 'border-slate-200 hover:border-blue-300 bg-white'
                     }`;
                     label.innerHTML = `
@@ -1468,7 +1463,7 @@
                     const label = document.createElement('label');
                     label.className = `flex items-start gap-3.5 p-3.5 rounded-2xl border-2 cursor-pointer transition ${
                         isChecked
-                            ? 'border-blue-600 bg-blue-50/80 shadow-2xs'
+                            ? 'border-blue-600 bg-blue-50/80'
                             : 'border-slate-200 hover:border-blue-300 bg-white'
                     }`;
                     label.innerHTML = `
@@ -1531,7 +1526,6 @@
                 optionsContainer.appendChild(table);
             }
 
-            // Update status tombol Ragu-Ragu & Navigasi Bawah
             document.getElementById('checkbox-doubt').checked = state.doubts[idx];
             document.getElementById('btn-prev').disabled = idx === 0;
 
@@ -1605,7 +1599,7 @@
                     colorClass = 'bg-blue-600 border-blue-700 text-white';
                 }
 
-                const activeRing = isActive ? 'ring-3 ring-slate-900 scale-105' : '';
+                const activeRing = isActive ? 'ring-4 ring-slate-900 scale-105' : '';
                 const btn = document.createElement('button');
                 btn.type = 'button';
                 btn.className = `h-11 rounded-xl border-2 font-extrabold text-sm transition flex items-center justify-center ${colorClass} ${activeRing}`;
@@ -1650,7 +1644,61 @@
         }
 
         // =====================================================================
-        // 7. PENILAIAN OTOMATIS & HALAMAN LAPORAN PEMBAHASAN
+        // 7. INTEGRASI GOOGLE SHEETS & INDIKATOR STATUS
+        // =====================================================================
+        function setGSheetStatus(type, message) {
+            const box = document.getElementById('gsheet-status');
+            if (!box) return;
+
+            const styles = {
+                pending: {
+                    cls: 'border-sky-200 bg-sky-50 text-sky-900',
+                    icon: 'fa-solid fa-spinner fa-spin text-sky-600'
+                },
+                success: {
+                    cls: 'border-emerald-200 bg-emerald-50 text-emerald-900',
+                    icon: 'fa-solid fa-circle-check text-emerald-600'
+                },
+                warning: {
+                    cls: 'border-amber-200 bg-amber-50 text-amber-900',
+                    icon: 'fa-solid fa-triangle-exclamation text-amber-600'
+                },
+                error: {
+                    cls: 'border-rose-200 bg-rose-50 text-rose-900',
+                    icon: 'fa-solid fa-circle-xmark text-rose-600'
+                }
+            };
+
+            const s = styles[type] || styles.pending;
+            box.className = `px-4 py-3 rounded-2xl border text-xs sm:text-sm font-semibold flex items-center gap-2.5 ${s.cls}`;
+            box.innerHTML = `<i class="${s.icon}"></i><span>${message}</span>`;
+        }
+
+        async function kirimKeGSheet(payload) {
+            const url = (typeof GSHEET_URL === 'string') ? GSHEET_URL.trim() : '';
+            if (!url) {
+                setGSheetStatus('warning', 'URL Google Sheets belum diisi pada konstanta GSHEET_URL. Hasil hanya tampil di perangkat ini.');
+                return;
+            }
+
+            setGSheetStatus('pending', 'Mengirim rekap nilai peserta ke Google Sheets...');
+
+            try {
+                await fetch(url, {
+                    method: 'POST',
+                    mode: 'no-cors',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(payload)
+                });
+                setGSheetStatus('success', 'Rekap nilai berhasil dikirim ke Google Sheets.');
+            } catch (err) {
+                console.error('Gagal mengirim ke Google Sheets:', err);
+                setGSheetStatus('error', 'Gagal mengirim rekap nilai ke Google Sheets. Periksa koneksi internet atau URL Web App.');
+            }
+        }
+
+        // =====================================================================
+        // 8. PENILAIAN OTOMATIS & HALAMAN LAPORAN PEMBAHASAN
         // =====================================================================
         function checkAnswerCorrectness(q, ans) {
             if (q.type === 'pg') {
@@ -1672,7 +1720,7 @@
             return 'empty';
         }
 
-        function formatAnswerText(q, ans, isKey = false) {
+        function formatAnswerText(q, ans) {
             const letters = ['A', 'B', 'C', 'D'];
             if (q.type === 'pg') {
                 if (ans === null || ans === undefined) return '<span class="italic text-slate-400">Tidak dijawab</span>';
@@ -1731,7 +1779,7 @@
                         </div>
                         <div class="p-3 rounded-xl bg-blue-50/70 border border-blue-200">
                             <div class="font-bold text-blue-800 mb-1">Kunci Jawaban:</div>
-                            <div class="text-blue-950">${formatAnswerText(q, q.answer, true)}</div>
+                            <div class="text-blue-950">${formatAnswerText(q, q.answer)}</div>
                         </div>
                     </div>
                     <div class="p-3 rounded-xl bg-amber-50 border border-amber-200 text-xs text-amber-950">
@@ -1755,10 +1803,10 @@
                 predColor = 'bg-amber-500 text-slate-950';
             }
 
-            // Hitung waktu terpakai dari basis 75 menit (4.500 detik)
             const elapsedSec = Math.max(1, (75 * 60) - state.timeLeft);
             const usedMin = Math.floor(elapsedSec / 60);
             const usedSec = elapsedSec % 60;
+            const timeText = `${usedMin} mnt ${usedSec} dtk`;
 
             document.getElementById('res-student-identity').innerText = `${state.nama} (NISN: ${state.nisn})`;
             document.getElementById('res-mapel-name').innerText = state.mapel === 'matematika' ? 'Matematika (Numerasi SD)' : 'Literasi (Membaca SD)';
@@ -1770,10 +1818,21 @@
             document.getElementById('res-correct').innerText = correct;
             document.getElementById('res-wrong').innerText = wrong;
             document.getElementById('res-empty').innerText = empty;
-            document.getElementById('res-time-used').innerText = `${usedMin} mnt ${usedSec} dtk`;
+            document.getElementById('res-time-used').innerText = timeText;
 
             showPage('page-result');
             window.scrollTo({ top: 0, behavior: 'smooth' });
+
+            kirimKeGSheet({
+                nisn: state.nisn,
+                nama: state.nama,
+                mapel: state.mapel,
+                skor: score,
+                benar: correct,
+                salah: wrong,
+                kosong: empty,
+                waktu: timeText
+            });
         }
 
         function resetToHome() {
